@@ -1,0 +1,22 @@
+{
+  "universe_usage_history": [
+    {
+      "assignment_id": "2026-02-12T05:58:48Z-azure-cleanup",
+      "universe": "Alien",
+      "timestamp": "2026-02-12T05:58:48Z"
+    }
+  ],
+  "assignment_cast_snapshots": {
+    "2026-02-12T05:58:48Z-azure-cleanup": {
+      "universe": "Alien",
+      "agent_map": {
+        "ripley": "Ripley",
+        "parker": "Parker",
+        "dallas": "Dallas",
+        "hudson": "Hudson",
+        "scribe": "Scribe"
+      },
+      "created_at": "2026-02-12T05:58:48Z"
+    }
+  }
+}
